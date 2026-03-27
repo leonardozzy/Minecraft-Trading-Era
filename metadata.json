@@ -1,0 +1,5 @@
+{
+  "name": "Minecraft Clone",
+  "description": "A browser-based Minecraft clone built with React and Three.js.",
+  "requestFramePermissions": []
+}
